@@ -14,10 +14,21 @@ Görüntülerdeki kitaplar ve alıntılar örnektir.
 
 ## Kurulum
 
-- **Android:** [Okuma-Atolyesi.apk](https://github.com/mkaragozz/okuma-atolyesi/raw/main/Okuma-Atolyesi.apk) dosyasını indirip açın. Android 8.0 ve üstü gerekir. Telefon "bilinmeyen kaynak" izni ister.
-- **Bilgisayar, iPhone, iPad:** [okuma-kavram-atolyesi.html](okuma-kavram-atolyesi.html) sayfasında sağ üstteki indirme simgesine basın, inen dosyayı tarayıcıda açın.
+### **[Uygulamayı aç: mkaragozz.github.io/okuma-atolyesi](https://mkaragozz.github.io/okuma-atolyesi/)**
 
-Telefondaki uygulama ile HTML dosyasının kayıtları ayrıdır. Birinden ötekine geçmek için **Yedekle** ile yedek alıp öbüründe geri yükleyin.
+Dosya indirmek gerekmez. Adresi açıp ana ekrana ekleyin; sonra internetsiz de çalışır.
+
+- **Android:** Chrome'da açın, üstteki **Uygulamayı yükle** düğmesine basın. Düğme çıkmazsa **⋮** menüsünden **Uygulamayı yükle** veya **Ana ekrana ekle** deyin.
+- **iPhone / iPad:** Safari'de açın, **Paylaş** düğmesinden **Ana Ekrana Ekle** deyin.
+- **Bilgisayar:** Chrome veya Edge'de açın, adres çubuğundaki **Yükle** simgesine tıklayın.
+
+<details><summary>Dosyayla kullanmak isteyenler için</summary>
+
+- [Android dosyası (APK, 1,5 MB, sürüm 1.0)](https://github.com/mkaragozz/okuma-atolyesi/raw/main/Okuma-Atolyesi.apk): Android 8.0 ve üstü. Telefon "bilinmeyen kaynak" izni ister. Uygulama kapalıyken de tekrar bildirimi verir.
+- [Tek HTML dosyası](okuma-kavram-atolyesi.html): açılan sayfada indirme simgesine basın, inen dosyayı tarayıcıda açın.
+
+Farklı yollarla kurulanların kayıtları ayrıdır. Geçmek için **Yedekle** ile yedek alıp ötekinde geri yükleyin.
+</details>
 
 ## Neler yapar?
 
@@ -25,7 +36,7 @@ Telefondaki uygulama ile HTML dosyasının kayıtları ayrıdır. Birinden ötek
 - Metinde geçen kavramları ve kişi adlarını bulur, hangi sayfalarda geçtiklerini listeler. Kavram ile ismi birlikte süzer.
 - **Alıntılarım:** okurken seçilen metni sayfa numarası, yazar ve yayıneviyle saklar. Kaynakçayı APA, MLA veya Chicago biçiminde yazar.
 - **Yazıyı aktar:** Google Lens ile fiziki kitaptan kopyalanan metni alıntı ya da tam sayfa olarak ekler. Tam sayfalar sırayla birleşip okunabilir bir kitap olur.
-- Alıntıya etiket, yorum, önem derecesi, renk ve tekrar günü eklenir. Android uygulaması tekrar günü bildirim verir.
+- Alıntıya etiket, yorum, önem derecesi, renk ve tekrar günü eklenir. Günü gelenler uygulama açılınca gösterilir; APK sürümü ayrıca bildirim verir.
 - Kitaplık, kapak fotoğrafları, yer imi, renkli çizim, bütün kitaplarda arama ve kavram haritası vardır.
 - Seçilenleri PDF veya Word olarak kaydeder, yazdırır.
 
@@ -33,7 +44,7 @@ Taranmış (yalnızca resimden oluşan) PDF'lerin yazısını okuyamaz. Onun iç
 
 ## Güvenlik
 
-- Hesap istemez, veri göndermez. Android uygulamasının internet izni yoktur.
+- Hesap istemez, veri göndermez. İnternet adresinden kurulan sürüm yalnızca kendi dosyalarını indirmek ve güncellemek için bağlanır. APK'nın internet izni yoktur.
 - Kayıtlar şifrelenmez; yedek dosyası da şifresizdir.
 - Uygulamayı kaldırmak veya tarayıcının site verilerini silmek kayıtları da siler. Düzenli yedek alın.
 
