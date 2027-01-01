@@ -1,0 +1,6 @@
+# İmza anahtarı ve parolalar depoya girmez
+*.jks
+*.keystore
+*parola*.txt
+# Kişisel yedekler
+okuma-atolyesi-yedek*
